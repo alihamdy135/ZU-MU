@@ -1,0 +1,33 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter runtime state
+.ipynb_checkpoints/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Dataset files and derived checkpoints (do not commit EEG data)
+data/
+datasets/
+*.mat
+*.edf
+*.fif
+*.set
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Local run outputs and caches
+outputs/
+checkpoints/
+.cache/
